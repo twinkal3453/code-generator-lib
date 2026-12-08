@@ -1,9 +1,10 @@
 {
   "name": "code-generator-library",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -18,13 +19,17 @@
   "scripts": {
     "build": "tsup && tsc --emitDeclarationOnly --outDir dist",
     "test": "vitest run",
-    "prepublishOnly": "npm run build"
+    "prepack": "npm run build",
+    "prepublishOnly": "npm test"
   },
   "keywords": [
     "qr",
     "qrcode",
     "qr-code",
     "qr-code-generator",
+    "qr-code-styles",
+    "gradient-qr-code",
+    "qr-code-with-logo",
     "barcode",
     "barcode-generator",
     "code128",
@@ -51,7 +56,7 @@
   ],
   "author": "Twinkal K Raj",
   "license": "ISC",
-  "description": "A zero-dependency universal npm library for generating Code 128 Barcodes and QR Codes as SVG strings or Base64 Data URIs.",
+  "description": "A zero-dependency universal QR code and Code 128 barcode generator with rounded, gradient, logo, and minimal QR styles, SVG strings, and Base64 Data URIs.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/twinkal3453/code-generator-lib.git"

@@ -28,7 +28,8 @@ Try out the library live without installing anything! Visit the interactive play
 - 🚀 **100% Zero Dependencies**: Lightweight, secure, and blazingly fast. No heavy native canvas or native binary dependencies.
 - 🌐 **Interactive Web Playground**: Generate and test codes live at [codestudio-kappa.vercel.app](https://codestudio-kappa.vercel.app/).
 - 📦 **Universal / Cross-Platform**: Runs seamlessly in **Node.js**, **Browsers**, **React**, **Next.js**, **Vue**, **Angular**, **Svelte**, and **React Native**.
-- 🔲 **QR Code Generator**: Creates customizable QR codes with custom error correction levels (`L`, `M`, `Q`, `H`), colors, sizes, and margins.
+- 🔲 **QR Code Generator**: Choose classic, rounded, gradient, logo, or minimal styles with custom error correction levels (`L`, `M`, `Q`, `H`), colors, sizes, and margins.
+- 🌈 **Gradient Shades & Logos**: Customize gradient start/end colors and direction, or embed a centered logo with high error correction.
 - 📊 **Code 128 Barcode Generator**: Generates crisp, standard Code 128 (Set B) barcodes for inventory, logistics, labels, and products.
 - 🎨 **Multiple Output Formats**: Output directly as **Base64 SVG Data URIs** (perfect for `<img src="...">`) or raw **SVG strings**.
 - 📘 **First-Class TypeScript Support**: Full type definitions built right into the package.
@@ -49,6 +50,15 @@ yarn add code-generator-library
 # pnpm
 pnpm add code-generator-library
 ```
+
+To update an existing installation to the latest release:
+
+```bash
+npm install code-generator-library@latest
+```
+
+Version **1.1.0** adds rounded, gradient, logo, and minimal QR styles. The default
+remains `classic`, so existing calls to `generateQR` keep the same appearance.
 
 ---
 
